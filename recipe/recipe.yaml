@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: redis-server
-  version: "8.12.1"
+  version: "8.12.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/redis/redis/releases/download/${{ version }}/redis-full-${{ version }}.tar.gz
-  sha256: 452c260bfc94fad3cc7e1fc03205056b7baa3a62b5cc188a12c773475c9f475f
+  sha256: 29541480b7c953f555e18f0405fa3444a4df60e0140fcbfb7064d151b528d29a
 
 build:
   number: 0
